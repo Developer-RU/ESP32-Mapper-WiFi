@@ -9,9 +9,7 @@ This project is intended to be free to use for research, education, diagnostics,
 ## Related Project
 
 Companion mobile app:
-- [IOS-Mapper WiFi](../Wi-Fi%20Mapper)
-
-If your repositories are published separately on GitHub, replace this relative link with the public iOS app repository URL.
+- [IOS-Mapper WiFi](https://github.com/Developer-RU/IOS-Mapper-WiFi)
 
 ## Features
 

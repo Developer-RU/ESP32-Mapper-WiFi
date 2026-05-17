@@ -48,4 +48,4 @@ Implements:
 ## Companion App
 
 This firmware is designed for:
-- [IOS-Mapper WiFi](../../Wi-Fi%20Mapper)
+- [IOS-Mapper WiFi](https://github.com/Developer-RU/IOS-Mapper-WiFi)

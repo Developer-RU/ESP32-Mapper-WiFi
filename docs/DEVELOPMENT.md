@@ -42,4 +42,4 @@ Serial logs are categorized by tags:
 ## Companion Integration
 
 Used by IOS-Mapper WiFi app:
-- [IOS-Mapper WiFi](../../Wi-Fi%20Mapper)
+- [IOS-Mapper WiFi](https://github.com/Developer-RU/IOS-Mapper-WiFi)
