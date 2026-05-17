@@ -1,5 +1,9 @@
 # ESP32-Mapper WiFi
 
+[![CI](https://img.shields.io/badge/CI-not%20configured-lightgrey)](https://github.com/Developer-RU/ESP32-Mapper-WiFi/actions)
+[![Platform](https://img.shields.io/badge/platform-ESP32%20%7C%20PlatformIO-blue)](https://platformio.org/)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 ESP32-Mapper WiFi is the companion firmware for IOS-Mapper WiFi.
 
 It provides command-driven nearby Wi-Fi scan collection over a local HTTP API exposed from the ESP32 access point.
@@ -98,6 +102,7 @@ Additional docs:
 - [Architecture](docs/ARCHITECTURE.md)
 - [API Reference](docs/API_REFERENCE.md)
 - [Development Notes](docs/DEVELOPMENT.md)
+- [Release Notes v1.0.0](docs/RELEASE_NOTES_v1.0.0.md)
 
 ## Free Use Notice
 
